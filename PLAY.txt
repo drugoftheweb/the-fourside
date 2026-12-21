@@ -1,0 +1,72 @@
+THE FOURSIDE
+PLAGUE / 202X
+PlayStation homebrew  |  NTSC  |  1 player
+
+GET STARTED
+
+1. Extract the ZIP. Leave The-Fourside.bin and The-Fourside.cue together.
+2. Open The-Fourside.cue in a PS1 emulator. Use a digital gamepad in
+   port 1 and a formatted memory card in slot 1.
+3. Press Start. Choose one of the three files with Up or Down and press X.
+
+For direct boot, open Direct Boot/The-Fourside.exe inside the emulator.
+That file is a PlayStation executable. Windows cannot run it on its own.
+The disc and direct boot contain the same game. Some emulators assign
+a separate memory card to each launch method.
+
+CONTROLS
+
+D-pad       Move, choose a link or select a letter
+X           Open, use or type
+Circle      Back or delete. A round O in a prompt means Circle.
+Triangle    Pause, change settings or save
+Start       Open the index from the home page
+Select      Toggle music on the home page
+
+Try the terminal. Choose a letter with the D-pad, then press X.
+Start or Square submits a word. Select recalls the previous entry.
+Circle on an empty line takes you back. HELP is a good first word.
+
+In the 3D room, Up and Down walk. Left and Right turn.
+L1 and R1 sidestep. L2 and R2 look up and down.
+Tap Square to level the view or hold it to run.
+Move close and aim until the object name appears. Press X to use it.
+
+In the arcade and other special pages, follow the prompts at the bottom.
+In the trophy case, press X for a clue. Start checks the circuit.
+When the circuit opens, use X to pick two squares, Select for notes
+and Start to try the arrangement.
+
+OPTIONS AND SAVES
+
+Press Triangle and use Left or Right to change a setting.
+Scenes switches between first-person and classic room controls.
+Music switches between PlayStation arrangements and 8-bit music.
+Volume has six positions, including silence.
+
+One free block on card 1 holds the three game files. Changes save
+automatically. A gold card means a write is in progress. Wait for the
+green check before closing the emulator or changing cards. For a manual
+save, choose SAVE NOW in the pause menu and wait for CARD 1 / SAVED.
+Without a card you can still play until you close the game.
+
+OPTIONAL COMPLETED SAVE
+
+Extras/Completed.mcd is a separate 128 KB virtual card. File 1 has seen
+the credits, earned all 16 trophies and found all 20 songs. This is an
+optional copy of a completed run. It does not load by itself.
+To explore it, make a copy and choose that copy as card 1 before boot.
+Keep your regular card separate and never overwrite it with this file.
+
+ABOUT THIS EDITION
+
+This is the complete 202X console campaign with a new PlayStation display,
+controller input, sound, and memory-card support. The home page draws on
+the website's animated artwork. The guestbook, visitor counter, archive
+and external destinations use local versions. No network is needed.
+The clock advances during play.
+
+The disc and the direct-boot executable were run in PCSX-ReARMed with
+its built-in BIOS replacement. Physical console operation is unverified.
+No emulator, BIOS or system software is included.
+
